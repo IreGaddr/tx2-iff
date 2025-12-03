@@ -89,6 +89,10 @@ name = "compression"
 harness = false
 required-features = ["encoder", "decoder"]
 
+[[bin]]
+name = "viewer"
+required-features = ["gpu"]
+
 [profile.release]
 opt-level = 3
 lto = true
